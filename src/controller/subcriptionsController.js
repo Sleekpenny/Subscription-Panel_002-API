@@ -47,7 +47,6 @@ const createSubscription = async (req, res, next)=>{
         console.error(e);
         next(e)
     }
-
 };
 
 const getUserSubscriptions = async(req, res, next)=>{
